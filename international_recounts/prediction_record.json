@@ -1,0 +1,15 @@
+{
+  "locked_utc": "2026-11-20T22:08:24.768876+00:00",
+  "sha256": {
+    "PROTOCOL.md": "e8df8002152d001f1ced5e17068241858abd9bedcdbb39f5faee1147fd6b4626",
+    "analysis/predict.py": "9852be55a81492f1a29d2d7f98d9b950ef348c4d9f5535214cf268f538a71cf7",
+    "data/ee_ballot.csv": "d490aaeb0df8a8d58644f5707e05ecd17fe9617b4d3c2916468a9881abb87fc5",
+    "data/ee_districts.csv": "326891135a00b7ee08957c24178e25de1b4152b9b44159b090d9db38affc89d2",
+    "data/cl_ballot.csv": "d7a25510bf7ac44493970b34cd7e60138d00fc83029523025e7264265fdaff1d",
+    "data/cl_districts.csv": "bdea648b59f62f8301f66d142ca9245c5ca9f265792ac7ca31bc8b93c377c3b9",
+    "results/ee_grid.csv": "491e39e07a5de3467976522841ee1113d7ef0ee28ce862429db1248e25692ae2",
+    "results/cl_grid.csv": "491e39e07a5de3467976522841ee1113d7ef0ee28ce862429db1248e25692ae2",
+    "results/ee_predictions.csv.gz": "58c40d5672b7c0bcb76131a79c62521f71d370804e097a51d031f15bb73e9153",
+    "results/cl_predictions.csv.gz": "25d69989c52bafcd6ef905b9314c660af0f38f6624a298fc8cbda72b583dcd92"
+  }
+}

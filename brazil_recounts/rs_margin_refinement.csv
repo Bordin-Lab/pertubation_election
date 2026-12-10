@@ -1,0 +1,13 @@
+year,office,ballot,max_field,represented_entrants,grid_expansions,refined_expansions,grid_disagreements,refined_disagreements,grid_disagreements_resolved,new_refined_disagreements,refined_mismatches_with_distinct_matched_list_seats,distinct_matched_list_seats_without_candidate_floors
+2006,state,observed,6,321,71,71,0,0,0,0,0,0
+2006,federal,observed,6,189,56,56,0,0,0,0,0,0
+2010,state,observed,6,388,221,220,1,0,1,0,0,0
+2010,federal,observed,6,149,64,63,1,0,1,0,0,0
+2014,state,observed,6,557,48,48,0,0,0,0,0,0
+2014,federal,observed,6,199,42,42,0,0,0,0,0,0
+2018,state,observed,6,570,24,24,0,0,0,0,0,0
+2018,federal,observed,6,254,86,86,7,7,0,0,7,0
+2022,state,observed,6,576,107,95,15,3,12,0,3,0
+2022,federal,observed,6,303,104,104,0,0,0,0,0,0
+2026,state,observed,6,425,154,154,0,0,0,0,0,0
+2026,federal,observed,6,253,177,175,2,0,2,0,0,0

@@ -1,0 +1,9 @@
+{
+  "locked_utc": "2026-11-20T22:09:26.127190+00:00",
+  "sha256": {
+    "BASELINE_AUDIT.md": "4ff36f1e04b62c82f98466b82098b71f0f8dde11ae4cf609057e52676aebefaf",
+    "analysis/recount.cpp": "63ed304888eb7337b028ef9f300337262cca6bea36315558df29454fd8f715a1",
+    "results/ee_base_recount.csv": "d0e454c1fed04ab4aada4b191a38e9ddc41940a37ade8bde4eef5421399d6f06",
+    "results/cl_base_recount.csv": "dbe0d69aee9cbff7a7c36109032f824d1401530fc6e588436b46e06556e4021f"
+  }
+}

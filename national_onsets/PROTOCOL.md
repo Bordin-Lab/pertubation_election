@@ -1,0 +1,23 @@
+# Fixed analysis protocol
+
+Recorded on 20 November 2026 before calculating or inspecting perturbation outcomes in the 2026 holdout. This is a local analysis record. The seven dose levels and the frozen-standings comparator were inherited from the completed 2022 experiment.
+
+## Populations and comparisons
+
+Development and numerical cross-check use Brazil 2022. The primary temporal holdout consists of the 26 electoral districts outside Rio Grande do Sul in 2026, each for the federal and the state or district legislature. Rio Grande do Sul in 2026 serves as a secondary descriptive check because it was analyzed previously. Run every available contest. Report all anomalies in observed winner reconstruction and give a separate analysis of fully reconstructed contests if applicable. Inputs are current TSE returns as downloaded, with valid personal votes, legally counted direct votes, federations and seats from the vacancies file. Use the previously applied roster convention of current active registration or positive valid personal votes in the counted return. Anonymize all contest-specific indices.
+
+Use every initially unelected active candidate with positive nominal votes. The ground truth is the target-list seat count on each of two full, independent statutory replays of the same gross increment: concentration on one candidate with direct-party weights coupled at their original ratio, versus proportional distribution across all channels of that list. Normalize both to the original total. Define a split as unequal target-list seat counts. Predict conditional on the unperturbed return, without using any perturbed ballot outcomes or a fitted coefficient.
+
+## Frozen predictions
+
+F: baseline standings as in the preceding analysis. Update the target's two eligible counts as a function of dose but hold all standings, list-quotient denominators, list eligibility and competitors' candidate counts at baseline.
+
+M: precompute each target list's competing highest-average thresholds from baseline rival list data, separately for the restricted remainder allocation and for the final open allocation if the restricted pool is exhausted. Advance the target list's own support by the prescribed gross increment, applying exact normalization to its absolute eligibility and its list quotient, and recompute its eligible counts under concentration or collective distribution. Keep every rival's eligibility, initial quota and permitted remainder seats frozen. Pairwise rankings can use unnormalized totals because all lists share the same normalization. At each stage score entry of the j-th target ticket by comparing its average against the (R-j+1)-th highest rival average. This produces a seat count without sequentially awarding seats. The target's split is the inequality of the two predicted counts. No parameters are learned or selected by accuracy.
+
+E: apply the same order-statistic calculation with rival counts and quotas updated only by the common deterministic normalization, using baseline raw votes and institutional cutoffs. This is an algebraic reconstruction control, not an independent empirical model. For indistinguishable aggregate quotients and totals at the critical boundary, flag the need for candidate-level tie-breaking. Report any exceptions rather than using holdout truth to resolve ties. Retain a conservative certificate for M where every rival stays in the same eligibility and quotient categories as at baseline.
+
+## Endpoints
+
+Seven fixed gross increments d/Q in {0.001, 0.003, 0.01, 0.03, 0.10, 0.30, 1}. Primary pooled dose-specific true positives, false positives, false negatives and P(split), retaining per-contest results, precision and sensitivity. For each candidate, compare the first sampled dose at which a split is predicted or observed, including a separate category for none through the grid. Evaluate first-dose exact hits among observed cases, misses and false onsets. These are sampled onsets; do not assume a split is monotone in dose. Predict failure of F by M differing from F and check against F differing from the full replay, including both false positives and false negatives. Report results at 0.03 and 1 even if performance is poor. Give both candidate-weighted and contest-level errors where aggregation matters.
+
+Compare F against archived 2022 aggregate outputs before scoring 2026. Calculate predictions before matching them to independent ground truth. Use E to audit exactness, retain numerical tolerances only for floating-point equality, and document any implementation corrections. No changes to M based on 2026 perturbation labels. Code, ballots, predictions, paired labels and source hashes accompany the report.

@@ -1,0 +1,82 @@
+{
+  "T": 23674188,
+  "Q": 338203,
+  "seats": 70,
+  "U": 1913048,
+  "A": 67111,
+  "threshold": 67640.6,
+  "shortfall": 529.6,
+  "nominal_fraction": "476067/478262",
+  "rows": [
+    {
+      "dose": 0.001,
+      "gross": 338.203,
+      "votes_i": 67446.68728062807,
+      "votes_c": 67121.90550159378,
+      "eligible_i": 6,
+      "eligible_c": 6,
+      "seats_i": 6,
+      "seats_c": 6
+    },
+    {
+      "dose": 0.003,
+      "gross": 1014.609,
+      "votes_i": 68118.03306989507,
+      "votes_c": 67143.71557006323,
+      "eligible_i": 7,
+      "eligible_c": 6,
+      "seats_i": 7,
+      "seats_c": 6
+    },
+    {
+      "dose": 0.01,
+      "gross": 3382.03,
+      "votes_i": 70467.4412695955,
+      "votes_c": 67220.04099656826,
+      "eligible_i": 7,
+      "eligible_c": 6,
+      "seats_i": 7,
+      "seats_c": 6
+    },
+    {
+      "dose": 0.03,
+      "gross": 10146.09,
+      "votes_i": 77177.44808890585,
+      "votes_c": 67438.02956594537,
+      "eligible_i": 7,
+      "eligible_c": 6,
+      "seats_i": 7,
+      "seats_c": 6
+    },
+    {
+      "dose": 0.1,
+      "gross": 33820.3,
+      "votes_i": 100632.319972049,
+      "votes_c": 68200.01000865009,
+      "eligible_i": 7,
+      "eligible_c": 7,
+      "seats_i": 7,
+      "seats_c": 7
+    },
+    {
+      "dose": 0.3,
+      "gross": 101460.9,
+      "votes_i": 167388.8601921935,
+      "votes_c": 70368.73547958049,
+      "eligible_i": 7,
+      "eligible_c": 8,
+      "seats_i": 7,
+      "seats_c": 8
+    },
+    {
+      "dose": 1.0,
+      "gross": 338203.0,
+      "votes_i": 398075.0144225093,
+      "votes_c": 77863.0564378031,
+      "eligible_i": 7,
+      "eligible_c": 10,
+      "seats_i": 7,
+      "seats_c": 8
+    }
+  ]
+}
